@@ -44,7 +44,7 @@ loginBtn.addEventListener("click", async () => {
   verifyingBox.classList.remove("hidden");
 
   try {
-    const response = await fetch("https://back-3et2.onrender.com", {
+    const response = await fetch("https://back-3et2.onrender.com/api/login", {
       method: "POST",
       headers: {
         "Content-Type": "application/json"
@@ -77,3 +77,4 @@ switchAccount.addEventListener("click", () => {
   step1.classList.remove("hidden");
 
 });
+
